@@ -1,0 +1,7 @@
+<nav aria-label="Main navigation">
+  <ul>
+    {%- for item in site.nav %}
+    <li><a href="{{ item.url | url }}"{% if page.url == item.url or (item.url != '/' and page.url.startsWith(item.url)) %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+    {%- endfor %}
+  </ul>
+</nav>

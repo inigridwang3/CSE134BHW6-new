@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% if title and title != site.name %}{{ title }} · {% endif %}{{ site.name }}</title>
+  <meta name="description" content="{{ description or site.tagline }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | url }}">
+  <script src="{{ '/assets/js/theme.js' | url }}" defer></script>
+  {%- for script in scripts %}
+  <script src="{{ script | url }}" defer></script>
+  {%- endfor %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="site-wrapper">
+    <header>
+      <p class="site-name"><a href="{{ '/' | url }}">{{ site.name }}</a></p>
+      <p class="tagline">{{ site.tagline }}</p>
+      {% include "nav.njk" %}
+    </header>
+    <main id="main">
+      {{ content | safe }}
+    </main>
+    {% include "footer.njk" %}
+  </div>
+</body>
+</html>

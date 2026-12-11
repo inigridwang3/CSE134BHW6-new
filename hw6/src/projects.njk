@@ -1,0 +1,16 @@
+---
+layout: base.njk
+title: Projects
+permalink: /projects/index.html
+---
+<h1>Projects</h1>
+<p>Case studies from my work. Each page has the details, and some include live repository activity.</p>
+<ul class="project-list">
+  {%- for project in collections.projects %}
+  <li>
+    <h2><a href="{{ project.url | url }}">{{ project.data.title }}</a></h2>
+    <p>{{ project.data.summary }}</p>
+    <p class="project-meta">{{ project.data.date | readableDate }} · {{ project.data.role }}</p>
+  </li>
+  {%- endfor %}
+</ul>

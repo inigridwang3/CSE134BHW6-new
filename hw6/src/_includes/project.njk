@@ -1,0 +1,26 @@
+---
+layout: base.njk
+---
+<article class="project-detail">
+  <p><a href="{{ '/projects/' | url }}">&larr; Back to all projects</a></p>
+  <h1>{{ title }}</h1>
+  <p class="project-summary">{{ summary }}</p>
+  <p class="project-meta">{{ date | readableDate }} · {{ role }}{% if stack %} · {{ stack }}{% endif %}</p>
+  <div class="project-body">
+    {{ content | safe }}
+  </div>
+
+  {%- if showActivity %}
+  <section class="project-activity" aria-labelledby="activity-heading">
+    <h2 id="activity-heading">Is this project still active?</h2>
+    <p>Recruiters and collaborators: check the latest commits to the portfolio's source repository without leaving the page.</p>
+    <button type="button" id="toggle-compact-btn" aria-pressed="false">Compact view</button>
+    <repo-activity repo="{{ site.repo }}">
+      <p class="fallback">
+        Live commit data needs JavaScript. See the
+        <a href="https://github.com/{{ site.repo }}/commits">commit history on GitHub</a> instead.
+      </p>
+    </repo-activity>
+  </section>
+  {%- endif %}
+</article>
