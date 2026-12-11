@@ -2,9 +2,9 @@
 
 A portfolio for recruiters and hiring managers at creative and entertainment companies, built with [Eleventy](https://www.11ty.dev/) (v3). One build produces every page.
 
-- Deployed site: https://cse134bhw6.netlify.app/
-- Project index: https://cse134bhw6.netlify.app/projects/
-- Web Component page: https://cse134bhw6.netlify.app/projects/repo-activity-widget/
+- Deployed site: https://cse134bhw6-new.netlify.app/
+- Project index: https://cse134bhw6-new.netlify.app/projects/
+- Web Component page: https://cse134bhw6-new.netlify.app/projects/repo-activity-widget/
 
 ## Build and preview
 
