@@ -86,7 +86,7 @@ The screenshots below show the AI's review of my earlier Web Component (`project
 
 ## Extra credit — Project topic filter (single-page app)
 
-Live at https://cse134bhw6.netlify.app/experiments/ (source `src/experiments.md` + `src/assets/js/explorer.js`).
+Live at https://cse134bhw6-new.netlify.app/experiments/ (source `src/experiments.md` + `src/assets/js/explorer.js`).
 
 - **Submit handler:** `form.addEventListener("submit", …)` in `explorer.js` calls `event.preventDefault()`, then `submitInputs()`.
 - **Request:** `fetch("https://api.oq-134b.site/validate-inputs", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ inputs: { topic, project } }) })`.
