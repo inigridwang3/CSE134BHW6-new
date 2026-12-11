@@ -1,21 +1,23 @@
 # Inigrid Wang — Portfolio
 
-A portfolio for recruiters and hiring managers at creative and entertainment companies, built with [Eleventy](https://www.11ty.dev/) (v3). One build produces every page.
+A portfolio for recruiters and hiring managers at creative and entertainment companies, built with **Eleventy (v3)**. One build produces every page.
 
-- Deployed site: https://cse134bhw6-new.netlify.app/
-- Project index: https://cse134bhw6-new.netlify.app/projects/
-- Web Component page: https://cse134bhw6-new.netlify.app/projects/repo-activity-widget/
+- **Deployed site:** https://cse134bhw6-new.netlify.app/
+- **Project index:** https://cse134bhw6-new.netlify.app/projects/
+- **Web Component page:** https://cse134bhw6-new.netlify.app/projects/repo-activity-widget/
 
-## Build and preview
+## Build and Preview
 
-- **Node version tested:** 22 (`netlify.toml` pins `NODE_VERSION = "22"`)
+- **Node version:** Node.js `22` (tested on Node `22`; `netlify.toml` pins `NODE_VERSION = "22"`)
 - **Install:** `npm ci`
 - **Build:** `npm run build`
-- **Preview:** `npm run preview` (Eleventy dev server at http://localhost:8080/), or serve the output with any static server, for example `npx http-server _site`
+- **Preview:** `npm run preview` (Eleventy dev server at `http://localhost:8080/`), or serve the output with any static server, for example `npx http-server _site`
 - **Output folder:** `_site/`
-- **Hosting (Netlify):** build command `npm run build`, publish directory `_site` (also set in `netlify.toml`). Any static host works: upload the contents of `_site/`.
+- **Hosting (Netlify):** Build command `npm run build`, publish directory `_site` (also configured in `netlify.toml`). Any static host works by uploading the contents of `_site/`.
 
-```
+## Project Structure
+
+```text
 eleventy.config.js        generator config, `projects` collection, date filter
 package.json / package-lock.json
 netlify.toml
@@ -34,11 +36,11 @@ docs/                     AI review screenshots used in the walkthrough
 ## Rebuild checks (Parts 1 and 2)
 
 **Shared layout edit.** The footer lives in `src/_includes/footer.njk` (navigation in `src/_includes/nav.njk` and `src/_data/site.js`). Change the footer text, run `npm run build`, and the change appears on every page, for example:
-[Home](https://cse134bhw6.netlify.app/), [Projects](https://cse134bhw6.netlify.app/projects/), [About](https://cse134bhw6.netlify.app/about/), [Contact](https://cse134bhw6.netlify.app/contact/), [Readings](https://cse134bhw6.netlify.app/readings/).
+[Home](https://cse134bhw6-new.netlify.app/), [Projects](https://cse134bhw6-new.netlify.app/projects/), [About](https://cse134bhw6-new.netlify.app/about/), [Contact](https://cse134bhw6-new.netlify.app/contact/), [Readings](https://cse134bhw6-new.netlify.app/readings/).
 
 **Add a collection entry.** The collection source is `src/projects/*.md` (front matter: `title`, `date`, `summary`, `role`, `stack`, `topics`). Add a new `.md` file there and rebuild. Nothing else needs to change:
-- [Index](https://cse134bhw6.netlify.app/projects/) lists the new entry.
-- Its detail page appears at `/projects/<file-name>/`, for example [AquaQuest](https://cse134bhw6.netlify.app/projects/aquaquest/).
+- [Index](https://cse134bhw6-new.netlify.app/projects/) lists the new entry.
+- Its detail page appears at `/projects/<file-name>/`, for example [AquaQuest](https://cse134bhw6-new.netlify.app/projects/aquaquest/).
 
 ## Portfolio Walkthrough
 
